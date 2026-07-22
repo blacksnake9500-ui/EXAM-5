@@ -1,0 +1,1251 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  transition: all 0.3s ease;
+  font-family: "Inter", sans-serif;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+body.darkmode {
+  background-color: black;
+  color: white;
+}
+body.darkmode ::-moz-selection {
+  background-color: white;
+  color: black;
+}
+body.darkmode ::selection {
+  background-color: white;
+  color: black;
+}
+body.darkmode nav .container {
+  padding: 10px 0px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  transition: all 0.3s ease;
+}
+body.darkmode nav .container ul {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+body.darkmode nav .container ul li {
+  position: relative;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: white;
+}
+body.darkmode nav .container ul li:hover {
+  color: black;
+}
+body.darkmode nav .container ul li::after {
+  position: absolute;
+  content: "";
+  background-color: black;
+  width: 0;
+  height: 2px;
+  left: 50%;
+  transform: translate(-50%);
+  bottom: -5px;
+  transition: all 0.3s ease;
+}
+body.darkmode nav .container ul li:hover::after {
+  width: 100%;
+}
+body.darkmode nav .container input {
+  padding: 10px 20px;
+  width: 300px;
+  border: none;
+  background-color: #F5F5F5;
+  border-radius: 10px;
+}
+body.darkmode .intro .container {
+  padding-bottom: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+body.darkmode .intro .container .intro_box1 {
+  width: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+body.darkmode .intro .container .intro_box1 .intro_1 {
+  width: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: black;
+  color: white;
+}
+body.darkmode .intro .container .intro_box1 .intro_1 img {
+  width: 200px;
+  height: 300px;
+  -o-object-fit: contain;
+     object-fit: contain;
+}
+body.darkmode .intro .container .intro_box1 .intro_2 {
+  width: 250px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: black;
+  color: white;
+  padding: 10px;
+}
+body.darkmode .intro .container .intro_box1 .intro_2 h1 {
+  font-weight: 300;
+}
+body.darkmode .intro .container .intro_box1 .intro_2 h1 span {
+  font-weight: 500;
+}
+body.darkmode .intro .container .intro_box1 .intro_2 img {
+  width: 100px;
+  height: 150px;
+  -o-object-fit: contain;
+     object-fit: contain;
+}
+body.darkmode .intro .container .intro_box1 .intro_3 {
+  width: 250px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: black;
+  color: white;
+  padding: 10px;
+}
+body.darkmode .intro .container .intro_box1 .intro_3 h1 {
+  font-weight: 300;
+}
+body.darkmode .intro .container .intro_box1 .intro_3 h1 span {
+  font-weight: 500;
+}
+body.darkmode .intro .container .intro_box1 .intro_3 img {
+  width: 100px;
+  height: 150px;
+  -o-object-fit: contain;
+     object-fit: contain;
+}
+body.darkmode .intro .container .intro_box2 {
+  background-color: black;
+  color: white;
+  width: 700px;
+  height: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+}
+body.darkmode .intro .container .intro_box2 .box2_info {
+  width: 300px;
+}
+body.darkmode .intro .container .intro_box2 .box2_info h1 {
+  font-size: 60px;
+  font-weight: 400;
+}
+body.darkmode .intro .container .intro_box2 .box2_info button {
+  padding: 10px 20px;
+  border: 1px solid black;
+  background-color: transparent;
+  margin-top: 30px;
+}
+body.darkmode .two .container {
+  padding: 50px 0px;
+}
+body.darkmode .two .container .two_title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+body.darkmode .two .container .two_title .arrow {
+  display: flex;
+  align-items: center;
+}
+body.darkmode .two .container .two_box {
+  padding: 30px 0px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+body.darkmode .two .container .two_box .two_card {
+  width: 200px;
+  background-color: black;
+  color: white;
+  border: 1px solid whiteF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 20px;
+  padding: 30px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+body.darkmode .two .container .two_box .two_card:hover i {
+  transform: scale(2);
+}
+body.darkmode .three .container {
+  padding: 50px 0px;
+}
+body.darkmode .three .container .three_title ul {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+body.darkmode .three .container .three_title ul li {
+  font-weight: 800;
+  position: relative;
+  cursor: pointer;
+}
+body.darkmode .three .container .three_title ul li::after {
+  position: absolute;
+  content: "";
+  width: 0;
+  height: 2px;
+  background-color: #211C24;
+  transition: all 0.3s ease;
+  transform: translate(-50%);
+  left: 50%;
+  bottom: -5px;
+}
+body.darkmode .three .container .three_title ul li:hover::after {
+  width: 100%;
+}
+body.darkmode .three .container .three_box {
+  padding: 50px 0px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  overflow-x: scroll;
+}
+body.darkmode .three .container .three_box::-webkit-scrollbar {
+  color: white;
+}
+body.darkmode .three .container .three_box .three_card {
+  width: 300px;
+  height: 450px;
+  background-color: black;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 20px;
+  position: relative;
+  gap: 20px;
+  text-align: center;
+  border-radius: 10px;
+  border: 1px solid white;
+}
+body.darkmode .three .container .three_box .three_card img {
+  width: 200px;
+  height: 200px;
+  -o-object-fit: contain;
+     object-fit: contain;
+}
+body.darkmode .three .container .three_box .three_card button {
+  padding: 15px 40px;
+  background-color: black;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  border: 1px solid white;
+}
+body.darkmode .three .container .three_box .three_card .heart {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  font-size: 30px;
+  color: red;
+}
+
+ul {
+  list-style: none;
+}
+
+button {
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+button:hover {
+  transform: scale(1.1);
+}
+button:active {
+  transform: scale(0.9);
+}
+
+::-moz-selection {
+  color: white;
+  background-color: black;
+}
+
+::selection {
+  color: white;
+  background-color: black;
+}
+
+nav .container {
+  padding: 10px 0px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  transition: all 0.3s ease;
+}
+nav .container ul {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+nav .container ul li {
+  position: relative;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: rgba(0, 0, 0, 0.377);
+}
+nav .container ul li:hover {
+  color: black;
+}
+nav .container ul li::after {
+  position: absolute;
+  content: "";
+  background-color: black;
+  width: 0;
+  height: 2px;
+  left: 50%;
+  transform: translate(-50%);
+  bottom: -5px;
+  transition: all 0.3s ease;
+}
+nav .container ul li:hover::after {
+  width: 100%;
+}
+nav .container input {
+  padding: 10px 20px;
+  width: 300px;
+  border: none;
+  background-color: #F5F5F5;
+  border-radius: 10px;
+}
+
+.hero {
+  background-color: #211C24;
+}
+.hero .container {
+  padding-top: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.hero .container .hero_card {
+  width: 500px;
+}
+.hero .container .hero_card h2 {
+  color: white;
+  font-size: 35px;
+}
+.hero .container .hero_card h1 {
+  font-size: 70px;
+  color: white;
+  font-weight: 300;
+}
+.hero .container .hero_card h1 span {
+  font-weight: 600;
+}
+.hero .container .hero_card p {
+  color: #909090;
+}
+.hero .container .hero_card button {
+  padding: 10px 20px;
+  transition: all 0.3s ease;
+  border: 1px solid white;
+  background-color: transparent;
+  color: white;
+  margin-top: 30px;
+}
+.hero .container .hero_card button:hover {
+  background-color: white;
+  color: #211C24;
+}
+.hero .container .hero_img {
+  cursor: pointer;
+}
+.hero .container .hero_img:hover {
+  transform: translateY(-40px);
+}
+
+.intro .container {
+  padding-bottom: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.intro .container .intro_box1 {
+  width: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.intro .container .intro_box1 .intro_1 {
+  width: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.intro .container .intro_box1 .intro_1 img {
+  width: 200px;
+  height: 300px;
+  -o-object-fit: contain;
+     object-fit: contain;
+}
+.intro .container .intro_box1 .intro_2 {
+  width: 250px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #EDEDED;
+  padding: 10px;
+}
+.intro .container .intro_box1 .intro_2 h1 {
+  font-weight: 300;
+}
+.intro .container .intro_box1 .intro_2 h1 span {
+  font-weight: 500;
+}
+.intro .container .intro_box1 .intro_2 img {
+  width: 100px;
+  height: 150px;
+  -o-object-fit: contain;
+     object-fit: contain;
+}
+.intro .container .intro_box1 .intro_3 {
+  width: 250px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #211C24;
+  color: white;
+  padding: 10px;
+}
+.intro .container .intro_box1 .intro_3 h1 {
+  font-weight: 300;
+}
+.intro .container .intro_box1 .intro_3 h1 span {
+  font-weight: 500;
+}
+.intro .container .intro_box1 .intro_3 img {
+  width: 100px;
+  height: 150px;
+  -o-object-fit: contain;
+     object-fit: contain;
+}
+.intro .container .intro_box2 {
+  background-color: #EDEDED;
+  width: 700px;
+  height: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+}
+.intro .container .intro_box2 .box2_info {
+  width: 300px;
+}
+.intro .container .intro_box2 .box2_info h1 {
+  font-size: 60px;
+  font-weight: 400;
+}
+.intro .container .intro_box2 .box2_info button {
+  padding: 10px 20px;
+  border: 1px solid black;
+  background-color: transparent;
+  margin-top: 30px;
+}
+
+.two .container {
+  padding: 50px 0px;
+}
+.two .container .two_title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.two .container .two_title .arrow {
+  display: flex;
+  align-items: center;
+}
+.two .container .two_box {
+  padding: 30px 0px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+.two .container .two_box .two_card {
+  width: 200px;
+  background-color: #EDEDED;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 20px;
+  padding: 30px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.two .container .two_box .two_card:hover i {
+  transform: scale(2);
+}
+
+.three .container {
+  padding: 50px 0px;
+}
+.three .container .three_title ul {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+.three .container .three_title ul li {
+  font-weight: 800;
+  position: relative;
+  cursor: pointer;
+}
+.three .container .three_title ul li::after {
+  position: absolute;
+  content: "";
+  width: 0;
+  height: 2px;
+  background-color: #211C24;
+  transition: all 0.3s ease;
+  transform: translate(-50%);
+  left: 50%;
+  bottom: -5px;
+}
+.three .container .three_title ul li:hover::after {
+  width: 100%;
+}
+.three .container .three_box {
+  padding: 50px 0px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  overflow-x: scroll;
+}
+.three .container .three_box::-webkit-scrollbar {
+  color: white;
+}
+.three .container .three_box .three_card {
+  width: 300px;
+  height: 450px;
+  background-color: #EDEDED;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 20px;
+  position: relative;
+  gap: 20px;
+  text-align: center;
+  border-radius: 10px;
+}
+.three .container .three_box .three_card img {
+  width: 200px;
+  height: 200px;
+  -o-object-fit: contain;
+     object-fit: contain;
+}
+.three .container .three_box .three_card button {
+  padding: 15px 40px;
+  background-color: black;
+  color: white;
+  border: none;
+  border-radius: 10px;
+}
+.three .container .three_box .three_card .heart {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  font-size: 30px;
+  color: red;
+}
+
+.four .container {
+  padding: 50px 0px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+.four .container .four_card {
+  width: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 20px;
+  padding: 10px;
+}
+.four .container .four_card:nth-of-type(3) {
+  background-color: #EAEAEA;
+}
+.four .container .four_card:nth-of-type(4) {
+  background-color: #2c2c2c;
+  color: white;
+}
+.four .container .four_card button {
+  padding: 10px 20px;
+  background-color: white;
+  border: 1px solid #211C24;
+}
+.four .container .four_card img {
+  width: 300px;
+  height: 300px;
+  -o-object-fit: contain;
+     object-fit: contain;
+}
+
+.five {
+  background-image: url("../imgs/five bg.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.five .container {
+  padding: 50px 0px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  flex-direction: column;
+  color: white;
+}
+.five .container h1 {
+  font-size: 50px;
+  font-weight: 200;
+}
+.five .container h1 span {
+  font-weight: 500;
+}
+.five .container p {
+  color: #909090;
+}
+.five .container button {
+  padding: 10px 20px;
+  background-color: transparent;
+  color: white;
+  border: 1px solid white;
+}
+
+footer {
+  background-color: black;
+}
+footer .container {
+  padding: 50px 0px;
+  color: white;
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+}
+footer .container .footer_card {
+  width: 400px;
+}
+footer .container .footer_card p {
+  padding-top: 20px;
+}
+footer .container ul {
+  line-height: 30px;
+}
+footer .container ul li {
+  transition: all 0.3s ease;
+}
+footer .container ul li:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 700px) {
+  .container {
+    max-width: 500px;
+    margin: 0 auto;
+    padding-left: 10px !important;
+    padding-right: 10px !important;
+  }
+  body.darkmode nav .container {
+    padding: 10px 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    transition: all 0.3s ease;
+  }
+  body.darkmode nav .container ul {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    display: none;
+  }
+  body.darkmode nav .container ul li {
+    position: relative;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    color: rgba(0, 0, 0, 0.377);
+  }
+  body.darkmode nav .container ul li:hover {
+    color: black;
+  }
+  body.darkmode nav .container ul li::after {
+    position: absolute;
+    content: "";
+    background-color: black;
+    width: 0;
+    height: 2px;
+    left: 50%;
+    transform: translate(-50%);
+    bottom: -5px;
+    transition: all 0.3s ease;
+  }
+  body.darkmode nav .container ul li:hover::after {
+    width: 100%;
+  }
+  body.darkmode nav .container input {
+    padding: 10px 20px;
+    width: 100%;
+    border: none;
+    background-color: #F5F5F5;
+    border-radius: 10px;
+  }
+  body.darkmode .hero {
+    background-color: #211C24;
+  }
+  body.darkmode .hero .container {
+    padding-top: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    flex-direction: column;
+  }
+  body.darkmode .hero .container .hero_card {
+    width: 100%;
+  }
+  body.darkmode .hero .container .hero_card h2 {
+    color: white;
+    font-size: 35px;
+  }
+  body.darkmode .hero .container .hero_card h1 {
+    font-size: 70px;
+    color: white;
+    font-weight: 300;
+  }
+  body.darkmode .hero .container .hero_card h1 span {
+    font-weight: 600;
+  }
+  body.darkmode .hero .container .hero_card p {
+    color: #909090;
+  }
+  body.darkmode .hero .container .hero_card button {
+    padding: 10px 20px;
+    transition: all 0.3s ease;
+    border: 1px solid white;
+    background-color: transparent;
+    color: white;
+    margin-top: 30px;
+  }
+  body.darkmode .hero .container .hero_card button:hover {
+    background-color: white;
+    color: #211C24;
+  }
+  body.darkmode .hero .container .hero_img {
+    cursor: pointer;
+    width: 100px;
+    display: none;
+    height: 300px;
+    -o-object-fit: contain;
+       object-fit: contain;
+  }
+  body.darkmode .two .container {
+    padding: 50px 0px;
+  }
+  body.darkmode .two .container .two_title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  body.darkmode .two .container .two_title .arrow {
+    display: flex;
+    align-items: center;
+  }
+  body.darkmode .two .container .two_box {
+    padding: 30px 0px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+  }
+  body.darkmode .two .container .two_box .two_card {
+    width: 200px;
+    background-color: black;
+    color: white;
+    border: 1px solid white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+    padding: 30px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  body.darkmode .two .container .two_box .two_card:hover i {
+    transform: scale(2);
+  }
+  body.darkmode .four .container {
+    padding: 50px 0px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+  }
+  body.darkmode .four .container .four_card {
+    width: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+    padding: 10px;
+  }
+  body.darkmode .four .container .four_card:nth-of-type(3) {
+    background-color: #EAEAEA;
+  }
+  body.darkmode .four .container .four_card:nth-of-type(4) {
+    background-color: #2c2c2c;
+    color: white;
+  }
+  body.darkmode .four .container .four_card button {
+    padding: 10px 20px;
+    background-color: white;
+    border: 1px solid #211C24;
+  }
+  body.darkmode .four .container .four_card img {
+    width: 300px;
+    height: 300px;
+    -o-object-fit: contain;
+       object-fit: contain;
+  }
+  nav .container {
+    padding: 10px 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    transition: all 0.3s ease;
+  }
+  nav .container ul {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    display: none;
+  }
+  nav .container ul li {
+    position: relative;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    color: rgba(0, 0, 0, 0.377);
+  }
+  nav .container ul li:hover {
+    color: black;
+  }
+  nav .container ul li::after {
+    position: absolute;
+    content: "";
+    background-color: black;
+    width: 0;
+    height: 2px;
+    left: 50%;
+    transform: translate(-50%);
+    bottom: -5px;
+    transition: all 0.3s ease;
+  }
+  nav .container ul li:hover::after {
+    width: 100%;
+  }
+  nav .container input {
+    padding: 10px 20px;
+    width: 100%;
+    border: none;
+    background-color: #F5F5F5;
+    border-radius: 10px;
+  }
+  .hero {
+    background-color: #211C24;
+  }
+  .hero .container {
+    padding-top: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    flex-direction: column;
+  }
+  .hero .container .hero_card {
+    width: 100%;
+  }
+  .hero .container .hero_card h2 {
+    color: white;
+    font-size: 35px;
+  }
+  .hero .container .hero_card h1 {
+    font-size: 70px;
+    color: white;
+    font-weight: 300;
+  }
+  .hero .container .hero_card h1 span {
+    font-weight: 600;
+  }
+  .hero .container .hero_card p {
+    color: #909090;
+  }
+  .hero .container .hero_card button {
+    padding: 10px 20px;
+    transition: all 0.3s ease;
+    border: 1px solid white;
+    background-color: transparent;
+    color: white;
+    margin-top: 30px;
+  }
+  .hero .container .hero_card button:hover {
+    background-color: white;
+    color: #211C24;
+  }
+  .hero .container .hero_img {
+    cursor: pointer;
+    width: 100px;
+    display: none;
+    height: 300px;
+    -o-object-fit: contain;
+       object-fit: contain;
+  }
+  .intro {
+    display: none;
+  }
+  .intro .container {
+    padding-bottom: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .intro .container .intro_box1 {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    flex-direction: column;
+  }
+  .intro .container .intro_box1 .intro_1 {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+  }
+  .intro .container .intro_box1 .intro_1 img {
+    width: 200px;
+    height: 300px;
+    -o-object-fit: contain;
+       object-fit: contain;
+  }
+  .intro .container .intro_box1 .intro_2 {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-color: #EDEDED;
+    padding: 10px;
+  }
+  .intro .container .intro_box1 .intro_2 h1 {
+    font-weight: 300;
+  }
+  .intro .container .intro_box1 .intro_2 h1 span {
+    font-weight: 500;
+  }
+  .intro .container .intro_box1 .intro_2 img {
+    width: 100px;
+    height: 150px;
+    -o-object-fit: contain;
+       object-fit: contain;
+  }
+  .intro .container .intro_box1 .intro_3 {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-color: #211C24;
+    color: white;
+    padding: 10px;
+  }
+  .intro .container .intro_box1 .intro_3 h1 {
+    font-weight: 300;
+  }
+  .intro .container .intro_box1 .intro_3 h1 span {
+    font-weight: 500;
+  }
+  .intro .container .intro_box1 .intro_3 img {
+    width: 100px;
+    height: 150px;
+    -o-object-fit: contain;
+       object-fit: contain;
+  }
+  .intro .container .intro_box2 {
+    background-color: #EDEDED;
+    width: 100%;
+    height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 20px;
+  }
+  .intro .container .intro_box2 .box2_info {
+    width: 300px;
+  }
+  .intro .container .intro_box2 .box2_info h1 {
+    font-size: 60px;
+    font-weight: 400;
+  }
+  .intro .container .intro_box2 .box2_info button {
+    padding: 10px 20px;
+    border: 1px solid black;
+    background-color: transparent;
+    margin-top: 30px;
+  }
+  .two .container {
+    padding: 50px 0px;
+  }
+  .two .container .two_title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .two .container .two_title .arrow {
+    display: flex;
+    align-items: center;
+  }
+  .two .container .two_box {
+    padding: 30px 0px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+  }
+  .two .container .two_box .two_card {
+    width: 200px;
+    background-color: #EDEDED;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+    padding: 30px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  .two .container .two_box .two_card:hover i {
+    transform: scale(2);
+  }
+  .three .container {
+    padding: 50px 0px;
+  }
+  .three .container .three_title ul {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .three .container .three_title ul li {
+    font-weight: 800;
+    position: relative;
+    cursor: pointer;
+  }
+  .three .container .three_title ul li::after {
+    position: absolute;
+    content: "";
+    width: 0;
+    height: 2px;
+    background-color: #211C24;
+    transition: all 0.3s ease;
+    transform: translate(-50%);
+    left: 50%;
+    bottom: -5px;
+  }
+  .three .container .three_title ul li:hover::after {
+    width: 100%;
+  }
+  .three .container .three_box {
+    padding: 50px 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    overflow-x: scroll;
+  }
+  .three .container .three_box::-webkit-scrollbar {
+    color: white;
+  }
+  .three .container .three_box .three_card {
+    width: 300px;
+    height: 450px;
+    background-color: #EDEDED;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 20px;
+    position: relative;
+    gap: 20px;
+    text-align: center;
+    border-radius: 10px;
+  }
+  .three .container .three_box .three_card img {
+    width: 200px;
+    height: 200px;
+    -o-object-fit: contain;
+       object-fit: contain;
+  }
+  .three .container .three_box .three_card button {
+    padding: 15px 40px;
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 10px;
+  }
+  .three .container .three_box .three_card .heart {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    font-size: 30px;
+    color: red;
+  }
+  .four .container {
+    padding: 50px 0px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+  }
+  .four .container .four_card {
+    width: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+    padding: 10px;
+  }
+  .four .container .four_card:nth-of-type(3) {
+    background-color: #EAEAEA;
+  }
+  .four .container .four_card:nth-of-type(4) {
+    background-color: #2c2c2c;
+    color: white;
+  }
+  .four .container .four_card button {
+    padding: 10px 20px;
+    background-color: white;
+    border: 1px solid #211C24;
+  }
+  .four .container .four_card img {
+    width: 300px;
+    height: 300px;
+    -o-object-fit: contain;
+       object-fit: contain;
+  }
+  .five {
+    background-image: url("../imgs/five bg.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+  .five .container {
+    padding: 50px 0px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    flex-direction: column;
+    color: white;
+  }
+  .five .container h1 {
+    font-size: 50px;
+    font-weight: 200;
+  }
+  .five .container h1 span {
+    font-weight: 500;
+  }
+  .five .container p {
+    color: #909090;
+  }
+  .five .container button {
+    padding: 10px 20px;
+    background-color: transparent;
+    color: white;
+    border: 1px solid white;
+  }
+  footer {
+    background-color: black;
+  }
+  footer .container {
+    padding: 50px 0px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    flex-direction: column;
+    text-align: center;
+  }
+  footer .container .footer_card {
+    width: 100%;
+  }
+  footer .container .footer_card p {
+    padding-top: 20px;
+  }
+  footer .container ul {
+    line-height: 30px;
+  }
+  footer .container ul li {
+    transition: all 0.3s ease;
+  }
+  footer .container ul li:hover {
+    text-decoration: underline;
+  }
+}/*# sourceMappingURL=main.css.map */
